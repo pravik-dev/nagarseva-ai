@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🏙️ NagarSeva AI
+### Report. Verify. Resolve.
 
-# Run and deploy your AI Studio app
+An AI-powered hyperlocal civic issue reporting platform for Indian citizens built for Vibe2Ship 2026 Hackathon.
 
-This contains everything you need to run your app locally.
+## 🔗 Live Demo
+👉 https://nagarseva-ai-599210868879.asia-southeast1.run.app
 
-View your app in AI Studio: https://ai.studio/apps/5da68fc9-0440-454e-8779-a28fa3862831
+## 🚀 Features
+- 📸 Image & Video based issue reporting
+- 🤖 Gemini AI powered issue categorization & severity analysis
+- 📊 Civic Analytics Dashboard with charts
+- 🏆 Citizen Leaderboard with Seva Points gamification
+- 📍 Geo-location based issue tracking
+- 🔍 Real-time issue tracking & resolution status
 
-## Run Locally
+## 🛠️ Tech Stack
+- React + TypeScript (Frontend)
+- Node.js (Backend)
+- Google Gemini API (AI Analysis)
+- Google AI Studio (Development)
+- Google Cloud Run (Deployment)
 
-**Prerequisites:**  Node.js
+## 🏗️ Problem Statement
+Community Hero - Hyperlocal Problem Solver (Vibe2Ship 2026)
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 👨‍💻 Developer
+Vikash Kumar | GitHub: pravik-dev
