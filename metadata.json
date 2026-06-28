@@ -1,0 +1,6 @@
+{
+  "name": "NagarSeva AI",
+  "description": "NagarSeva AI - A hyperlocal civic issue reporting platform for Indian citizens with Gemini-powered automated analysis.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
