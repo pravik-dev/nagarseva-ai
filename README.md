@@ -7,11 +7,23 @@ NagarSeva AI brings photo/video reports, AI-assisted issue descriptions, a publi
 
 [Project demo](https://nagarseva-ai-599210868879.asia-southeast1.run.app) · [Report an issue](https://github.com/pravik-dev/nagarseva-ai/issues)
 
+## Screenshots
+
+<!-- TODO: add real screenshots to docs/screenshots/ and uncomment.
+![Report issue](docs/screenshots/report-issue.png)
+![Civic dashboard](docs/screenshots/dashboard.png)
+![Grievance ledger](docs/screenshots/ledger.png)
+-->
+
+> Screenshots coming soon. Until then, try the [live demo](https://nagarseva-ai-599210868879.asia-southeast1.run.app).
+
 ## Authorship and contribution
 
 This project was created as an AI-assisted hackathon experiment. **The implementation was generated using Gemini AI. Vikash Kumar's contribution was limited to a few UI ideas.**
 
 The technology and features documented below describe the prototype; they are not a claim that Vikash independently implemented its frontend, backend or AI integration.
+
+<!-- TODO (Vikash): add anything else you personally did, e.g. product idea, testing, categories, demo. Only list what is true. -->
 
 ## What you can do
 
@@ -20,6 +32,8 @@ The technology and features documented below describe the prototype; they are no
 - Track reports through **Pending → In Progress → Resolved**.
 - Explore a civic dashboard, charts, map views and a filtered grievance ledger.
 - View a citizen leaderboard with Seva Points.
+
+**About "Verify":** in this prototype, verification means public listings that a ward representative or engineer could review and update. It is not automated image verification.
 
 Supported categories are **Pothole, Broken Streetlight, Waterlogging, Garbage, Damaged Road and Other**.
 
@@ -86,7 +100,7 @@ NODE_ENV=production npm start
 
 In PowerShell, use `$env:NODE_ENV="production"` followed by `npm start`.
 
-The server currently listens on **port 3000**, hardcoded in `server.ts`; configure the hosting target accordingly. A static-only host cannot run the Express API.
+The server listens on the `PORT` environment variable and defaults to **3000**. A static-only host cannot run the Express API.
 
 ## API overview
 
@@ -115,6 +129,10 @@ The server currently listens on **port 3000**, hardcoded in `server.ts`; configu
 The current backend has no authentication guard on report status updates and uses synchronous JSON-file persistence. Add authentication, authorization, stricter request validation and durable database storage before accepting real public reports at scale.
 
 Container-local files may be lost on restart or differ between instances. Media used for AI analysis is sent to the configured AI service; avoid submitting sensitive personal information during demonstrations.
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Contributing
 

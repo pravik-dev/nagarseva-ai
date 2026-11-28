@@ -9,7 +9,7 @@ import { Report } from "./src/types";
 dotenv.config();
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 // Configure JSON body parser with generous limits for image upload
 app.use(express.json({ limit: "25mb" }));
