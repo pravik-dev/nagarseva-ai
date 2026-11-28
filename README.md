@@ -7,6 +7,12 @@ NagarSeva AI brings photo/video reports, AI-assisted issue descriptions, a publi
 
 [Project demo](https://nagarseva-ai-599210868879.asia-southeast1.run.app) · [Report an issue](https://github.com/pravik-dev/nagarseva-ai/issues)
 
+## Authorship and contribution
+
+This project was created as an AI-assisted hackathon experiment. **The implementation was generated using Gemini AI. Vikash Kumar's contribution was limited to a few UI ideas.**
+
+The technology and features documented below describe the prototype; they are not a claim that Vikash independently implemented its frontend, backend or AI integration.
+
 ## What you can do
 
 - Submit civic issues with an image or video and location details.
@@ -114,4 +120,5 @@ Container-local files may be lost on restart or differ between instances. Media 
 
 Include the steps to reproduce a problem, expected behavior and relevant screenshots in an issue. For code changes, run `npm run lint` and `npm run build`, and check the report submission flow.
 
-**Developer:** [Vikash Kumar](https://github.com/pravik-dev)
+**Hackathon participant / UI ideas:** [Vikash Kumar](https://github.com/pravik-dev)  
+**Implementation:** Generated using Gemini AI.
